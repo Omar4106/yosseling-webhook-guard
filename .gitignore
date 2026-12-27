@@ -1,0 +1,9 @@
+/bin/
+/dist/
+*.exe
+*.prof
+coverage.out
+.env
+.env.*
+*.log
+.DS_Store
